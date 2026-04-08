@@ -1,0 +1,1 @@
+{"version":2,"defects":{"ExampleTest::testTwoValuesAreTheSame":7},"times":{"ExampleTest::testTwoValuesAreTheSame":0.024,"FunctionsTest::testAddFunction":0.005,"FunctionsTest::testAddFunctionWithNegativeNumbers":0,"FunctionsTest::testAddFunctionWithZero":0}}
